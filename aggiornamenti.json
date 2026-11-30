@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-11-30T06:15:00Z",
-  "ultimoControllo": "2026-11-30T06:15:00Z",
-  "controlli": 33,
+  "generato": "2026-11-30T11:10:00Z",
+  "ultimoControllo": "2026-11-30T11:10:00Z",
+  "controlli": 34,
   "esito": "parziale",
-  "messaggio": "Controllo del 30 novembre (7:00): nessuna novità. Su pid.cz invariati: tram 20 e 26 sabato 5/12 9:30–18:00 Červený Vrch – Dědina e tram 12, 15 e 20 nella notte 7–8/12 (22:00–4:00); nessuno sciopero annunciato nelle fonti consultate. Zoo 9:00–16:00 invariato, Castello 9:00–17:00 con guardia solenne alle 12:00, Mincovna senza chiusure a dicembre. Da confermare: hrad.cz (non raggiungibile), ora e posti di To Mars!, meteo.",
+  "messaggio": "Controllo del 30 novembre (12:00): nessuna novità. Su pid.cz invariati: tram 26 sabato 5/12 9:30–18:00 Červený Vrch – Dědina, tram 15 nella notte 7–8/12 (22:00–4:00), tram 9 sospeso Žižkov – Ohrada fino al 18/12; nessuna modifica per bus 112/234, metro, filobus 59, funicolare. Nessuno sciopero annunciato nelle fonti consultate. Zoo 9:00–16:00, Castello edifici 9:00–17:00 con guardia solenne alle 12:00, Mincovna senza chiusure a dicembre. Da confermare: hrad.cz (non raggiungibile), ora e posti di To Mars!, meteo.",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -55,18 +55,18 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-11-30T06:15:00Z",
+    "generale": "2026-11-30T11:10:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
-    "d6-zoo": "2026-11-30T06:15:00Z",
+    "d6-zoo": "2026-11-30T11:10:00Z",
     "d6-mincovna": "2026-11-21T06:09:25Z",
-    "d8-mincovna": "2026-11-30T06:15:00Z",
+    "d8-mincovna": "2026-11-30T11:10:00Z",
     "d7-vytopna": "2026-11-29T11:15:00Z",
     "d7-venceslao": "2026-11-28T06:20:00Z",
     "d6-mercatino": "2026-11-28T06:20:00Z",
-    "d7-castello": "2026-11-30T06:15:00Z",
+    "d7-castello": "2026-11-30T11:10:00Z",
     "d7-salita": "2026-11-24T06:07:28Z",
-    "d6-planetario": "2026-11-30T06:15:00Z",
+    "d6-planetario": "2026-11-30T11:10:00Z",
     "d8-lokal": "2026-11-29T11:15:00Z",
     "d7-funicolare": "2026-11-28T17:15:00Z"
   },
@@ -134,7 +134,7 @@
       ],
       "nota": "Domenica 6 tutti gli ingressi aperti fino alle 15:30; il trenino dello zoo è temporaneamente fuori servizio (sito ufficiale).",
       "fonte": "https://www.zoopraha.cz/en/before-visit/opening-time",
-      "controllato": "2026-11-30T06:15:00Z"
+      "controllato": "2026-11-30T11:10:00Z"
     },
     "d6-zoo-seggiovia": {
       "giorno": "2026-12-06",
@@ -170,7 +170,7 @@
       ],
       "nota": "Domenica 6 cucina fino alle 22:00, pausa cucina 16:00–17:00; martedì 8 aperto 11:30–23:00. Nessuna chiusura a dicembre.",
       "fonte": "https://www.restauracemincovna.cz/",
-      "controllato": "2026-11-30T06:15:00Z"
+      "controllato": "2026-11-30T11:10:00Z"
     },
     "d8-lokal": {
       "giorno": "2026-12-06",
@@ -194,7 +194,7 @@
       ],
       "nota": "Edifici 9:00–17:00 e guardia solenne 12:00 (prague.eu). Vánoční putování lun 7 dic 14:00–18:00 (gratis). hrad.cz non raggiungibile.",
       "fonte": "https://prague.eu/cs/objevujte/prazsky-hrad/",
-      "controllato": "2026-11-30T06:15:00Z"
+      "controllato": "2026-11-30T11:10:00Z"
     },
     "d7-vikarka": {
       "giorno": "2026-12-07",
