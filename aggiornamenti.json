@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-01T11:15:00Z",
-  "ultimoControllo": "2026-12-01T11:15:00Z",
-  "controlli": 37,
+  "generato": "2026-12-01T17:10:00Z",
+  "ultimoControllo": "2026-12-01T17:10:00Z",
+  "controlli": 38,
   "esito": "parziale",
-  "messaggio": "Controllo del 1 dicembre (12:00): nessuna novità. Invariati su pid.cz: tram 26 sabato 5/12 9:30–18:00 Červený Vrch – Dědina, tram 15 nella notte 7–8/12 (22:00–4:00), tram 9 sospeso Žižkov – Ohrada fino al 18/12, metro A Flora chiusa. Nessun avviso per tram 6, 17, 22, 23, 42, bus 112/234, metro B, funicolare. Nessuno sciopero annunciato. Zoo domenica 6/12 9:00–16:00. Mercatini Città Vecchia e San Venceslao 28/11–6/1, 10:00–22:00. Da confermare: hrad.cz (non raggiungibile), ora e posti di To Mars! (planetum.cz non leggibile).",
+  "messaggio": "Controllo del 1 dicembre (18:00): nessuna novità. Invariati su pid.cz: tram 26 sabato 5/12 9:30–18:00 Červený Vrch – Dědina, tram 15 nella notte 7–8/12 (22:00–4:00), tram 9 sospeso Žižkov – Ohrada fino al 18/12, metro A Flora chiusa. Nessun avviso per tram 6, 17, 22, 23, 42, metro B, funicolare. Nessuno sciopero annunciato. Zoo domenica 6/12 9:00–16:00. Cambio CNB 24,36 (1/12). Da confermare: hrad.cz (non raggiungibile), ora e posti di To Mars! (planetum.cz non leggibile).",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -55,10 +55,10 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-01T11:15:00Z",
+    "generale": "2026-12-01T17:10:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
-    "d6-zoo": "2026-12-01T11:15:00Z",
+    "d6-zoo": "2026-12-01T17:10:00Z",
     "d6-mincovna": "2026-11-21T06:09:25Z",
     "d8-mincovna": "2026-12-01T11:15:00Z",
     "d7-vytopna": "2026-12-01T06:20:00Z",
@@ -123,8 +123,8 @@
     ]
   },
   "cambio": {
-    "eurCzk": 24.41,
-    "data": "2026-11-30",
+    "eurCzk": 24.36,
+    "data": "2026-12-01",
     "fonte": "https://www.cnb.cz/en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/"
   },
   "stati": {
@@ -136,9 +136,9 @@
           "testo": "Aperto 9:00–16:00"
         }
       ],
-      "nota": "Domenica 6 tutti gli ingressi aperti fino alle 15:30; il trenino dello zoo è temporaneamente fuori servizio (sito ufficiale).",
+      "nota": "Domenica 6 tutti gli ingressi chiusi alle 15:30; il trenino dello zoo è temporaneamente fuori servizio (sito ufficiale).",
       "fonte": "https://www.zoopraha.cz/en/before-visit/opening-time",
-      "controllato": "2026-12-01T11:15:00Z"
+      "controllato": "2026-12-01T17:10:00Z"
     },
     "d6-zoo-seggiovia": {
       "giorno": "2026-12-06",
