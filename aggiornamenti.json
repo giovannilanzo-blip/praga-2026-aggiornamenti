@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-02T06:20:00Z",
-  "ultimoControllo": "2026-12-02T06:20:00Z",
-  "controlli": 39,
+  "generato": "2026-12-02T11:15:00Z",
+  "ultimoControllo": "2026-12-02T11:15:00Z",
+  "controlli": 40,
   "esito": "parziale",
-  "messaggio": "Controllo del 2 dicembre (7:00): nessuna novità. Invariati su pid.cz: tram 26 sabato 5/12 9:30–18:00 Červený Vrch – Dědina, tram 15 nella notte 7–8/12 (22:00–4:00), tram 9 sospeso Žižkov – Ohrada fino al 18/12, metro A Flora chiusa. Nessun avviso per tram 6, 17, 22, 23, 42, metro B; nessuno sciopero annunciato. Zoo domenica 6/12 9:00–16:00 (ingressi chiusi 15:30). Castello 9:00–17:00, guardia solenne 12:00. Cambio CNB 24,36 (1/12, fixing del 2/12 non ancora pubblicato). Da confermare: hrad.cz e planetum.cz non raggiungibili o non leggibili (ora e posti di To Mars!), orari funicolare.",
+  "messaggio": "Controllo del 2 dicembre (12:00): nessuna novità. Invariati su pid.cz: tram 26 sabato 5/12 9:30–18:00 Červený Vrch – Dědina, tram 15 nella notte 7–8/12 (22:00–4:00), tram 9 sospeso Žižkov – Ohrada fino al 18/12, metro A Flora chiusa, Airport Express con fermate modificate a Hlavní nádraží. Nessun avviso per tram 6, 17, 22, 23, 42, bus 112 e 234, filobus 59, funicolare; nessuno sciopero annunciato. Zoo: sabato e domenica ingressi aperti fino alle 15:30; da lunedì 7 a mercoledì 9 solo ingresso principale fino alle 15:30 (Nord chiuso, Sud 14:00). Cambio CNB 24,36 (fixing del 2/12 non ancora pubblicato). Da confermare: hrad.cz e planetum.cz non leggibili (ora e posti di To Mars!).",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -55,20 +55,20 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-02T06:20:00Z",
+    "generale": "2026-12-02T11:15:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
-    "d6-zoo": "2026-12-02T06:20:00Z",
+    "d6-zoo": "2026-12-02T11:15:00Z",
     "d6-mincovna": "2026-11-21T06:09:25Z",
     "d8-mincovna": "2026-12-02T06:20:00Z",
     "d7-vytopna": "2026-12-02T06:20:00Z",
     "d7-venceslao": "2026-12-01T11:15:00Z",
     "d6-mercatino": "2026-12-01T11:15:00Z",
-    "d7-castello": "2026-12-02T06:20:00Z",
+    "d7-castello": "2026-12-02T11:15:00Z",
     "d7-salita": "2026-11-24T06:07:28Z",
-    "d6-planetario": "2026-12-02T06:20:00Z",
+    "d6-planetario": "2026-12-02T11:15:00Z",
     "d8-lokal": "2026-12-02T06:20:00Z",
-    "d7-funicolare": "2026-12-01T11:15:00Z"
+    "d7-funicolare": "2026-12-02T11:15:00Z"
   },
   "domaniDaControllare": {
     "2026-12-05": [
@@ -123,6 +123,10 @@
       {
         "id": "d7-castello",
         "testo": "Concerti d'avvento della banda del Castello dal 6 al 20 dicembre alle 14:00 (prague.eu): confermare il giorno su hrad.cz."
+      },
+      {
+        "id": "d6-zoo",
+        "testo": "Zoo da lunedì 7 dicembre: ingresso Nord chiuso, ingresso Sud chiuso alle 14:00, principale alle 15:30."
       }
     ]
   },
@@ -140,9 +144,9 @@
           "testo": "Aperto 9:00–16:00"
         }
       ],
-      "nota": "Domenica 6 ingressi chiusi alle 15:30; trenino dello zoo fuori servizio; vasca dei becco a scarpa chiusa dal 3/12 (sito ufficiale).",
+      "nota": "Sab 5 e dom 6 tutti gli ingressi aperti fino alle 15:30; trenino fuori servizio; becco a scarpa chiuso dal 3/12. Da lun 7: ingresso Nord chiuso, Sud alle 14:00 (sito ufficiale).",
       "fonte": "https://www.zoopraha.cz/en/before-visit/opening-time",
-      "controllato": "2026-12-02T06:20:00Z"
+      "controllato": "2026-12-02T11:15:00Z"
     },
     "d6-zoo-seggiovia": {
       "giorno": "2026-12-06",
@@ -166,7 +170,7 @@
       ],
       "nota": "Pagina programma di planetum.cz: To Mars! il 6/12 presente, ora e posti non leggibili; confermare 16:30.",
       "fonte": "https://www.planetum.cz/en/",
-      "controllato": "2026-12-02T06:20:00Z"
+      "controllato": "2026-12-02T11:15:00Z"
     },
     "d8-mincovna": {
       "giorno": "2026-12-06",
@@ -202,7 +206,7 @@
       ],
       "nota": "Edifici 9:00–17:00, guardia solenne 12:00 (prague.eu); Putování lun 7 dic 14:00–18:00 (gratis); concerti d'avvento della banda 6–20/12 alle 14:00. hrad.cz non raggiungibile.",
       "fonte": "https://prague.eu/cs/objevujte/prazsky-hrad/",
-      "controllato": "2026-12-02T06:20:00Z"
+      "controllato": "2026-12-02T11:15:00Z"
     },
     "d7-vikarka": {
       "giorno": "2026-12-07",
