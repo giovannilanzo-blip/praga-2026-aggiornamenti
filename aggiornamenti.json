@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-06T11:15:00Z",
-  "ultimoControllo": "2026-12-06T11:15:00Z",
-  "controlli": 52,
+  "generato": "2026-12-06T17:10:00Z",
+  "ultimoControllo": "2026-12-06T17:10:00Z",
+  "controlli": 53,
   "esito": "parziale",
-  "messaggio": "Controllo del 6 dicembre (12:00): nessuna novità. Confermati su pid.cz: tram 9 sospeso fino al 18/12, tram 15 fermo dalle 22:00 del 7/12 alle 4:00 dell'8/12, Flora (A) chiusa, Airport Express con fermate modificate a Hlavní nádraží; nessun avviso per tram 6, 17, 22, 23, 26, 42, bus 112 e 234, metro B, filobus 59, funicolare. Nessuno sciopero trovato. Zoo 9–16: oggi ingressi aperti fino alle 15:30, lunedì 7 Nord chiuso, Sud e Sklenářka 14:00, principale 15:30; trenino fuori servizio. Mercatini Città Vecchia e San Venceslao confermati fino al 6/1 (San Venceslao 10–22). Cambio CNB 24,40 (4/12). Da confermare: hrad.cz non leggibile (403), posti di To Mars! non leggibili su planetum.cz, previsioni meteo puntuali non trovate.",
+  "messaggio": "Controllo del 6 dicembre (18:00): nessuna novità. Confermati su pid.cz: tram 9 sospeso fino al 18/12, tram 15 fermo nella notte tra 7 e 8/12 (fino alle 4:00 dell'8), Flora (A) chiusa, Airport Express con fermate modificate a Hlavní nádraží; nessun avviso per tram 6, 17, 22, 23, 26, 42, bus 112 e 234, metro B, filobus 59, funicolare. Nessuno sciopero annunciato. Zoo 7–9 dicembre: 9–16, Nord chiuso, principale 15:30, Sud e Sklenářka 14:00. Castello (prague.eu): edifici 9–17, guardia solenne 12:00. Da confermare: hrad.cz non leggibile (403), posti di To Mars! non leggibili su planetum.cz, previsioni meteo puntuali non trovate.",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -55,18 +55,18 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-06T11:15:00Z",
+    "generale": "2026-12-06T17:10:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
-    "d6-zoo": "2026-12-06T11:15:00Z",
+    "d6-zoo": "2026-12-06T17:10:00Z",
     "d6-mincovna": "2026-11-21T06:09:25Z",
     "d8-mincovna": "2026-12-06T06:20:00Z",
     "d7-vytopna": "2026-12-06T06:20:00Z",
     "d7-venceslao": "2026-12-01T11:15:00Z",
     "d6-mercatino": "2026-12-06T11:15:00Z",
-    "d7-castello": "2026-12-06T06:20:00Z",
+    "d7-castello": "2026-12-06T17:10:00Z",
     "d7-salita": "2026-11-24T06:07:28Z",
-    "d6-planetario": "2026-12-06T11:15:00Z",
+    "d6-planetario": "2026-12-06T17:10:00Z",
     "d8-lokal": "2026-12-06T06:20:00Z",
     "d7-funicolare": "2026-12-06T06:20:00Z",
     "d7-vikarka": "2026-12-06T06:20:00Z",
@@ -154,7 +154,7 @@
       ],
       "nota": "Dom 6 tutti gli ingressi fino alle 15:30; trenino fuori servizio; becco a scarpa non esposto dal 3/12. Da lun 7: Nord chiuso, Sud e Sklenářka 14:00, principale 15:30 (sito ufficiale).",
       "fonte": "https://www.zoopraha.cz/en/before-visit/opening-time",
-      "controllato": "2026-12-06T11:15:00Z"
+      "controllato": "2026-12-06T17:10:00Z"
     },
     "d6-zoo-seggiovia": {
       "giorno": "2026-12-06",
@@ -178,7 +178,7 @@
       ],
       "nota": "planetum.cz non mostra programma né posti per il 6/12: confermare sul sito o in biglietteria.",
       "fonte": "https://www.planetum.cz/en/",
-      "controllato": "2026-12-06T11:15:00Z"
+      "controllato": "2026-12-06T17:10:00Z"
     },
     "d8-mincovna": {
       "giorno": "2026-12-06",
@@ -214,7 +214,7 @@
       ],
       "nota": "Edifici 9:00–17:00, guardia solenne 12:00 (prague.eu); Putování lun 7 dic 14:00–18:00 (gratis). hrad.cz non raggiungibile (403).",
       "fonte": "https://prague.eu/cs/objevujte/prazsky-hrad/",
-      "controllato": "2026-12-06T06:20:00Z"
+      "controllato": "2026-12-06T17:10:00Z"
     },
     "d7-vikarka": {
       "giorno": "2026-12-07",
