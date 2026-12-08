@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-08T11:10:00Z",
-  "ultimoControllo": "2026-12-08T11:10:00Z",
-  "controlli": 58,
+  "generato": "2026-12-08T17:10:00Z",
+  "ultimoControllo": "2026-12-08T17:10:00Z",
+  "controlli": 59,
   "esito": "parziale",
-  "messaggio": "Controllo dell'8 dicembre (12:00): nessuna novità. Su pid.cz per l'8 e 9/12 restano solo tram 9 sospeso fino al 18/12, Flora (A) chiusa e Airport Express con fermate modificate a Hlavní nádraží; nessun avviso per le altre linee dell'itinerario. Nessuno sciopero annunciato trovato. Zoo 8–11/12: 9–16, Nord chiuso, principale 15:30, Sud 14:00, trenino fuori servizio. Da confermare: hrad.cz (403), Planetum (pagina senza programma), funicolare DPP, posti della cena folk, ghiaccio prima della partenza del 9.",
+  "messaggio": "Controllo dell'8 dicembre (18:00): nessuna novità. Su pid.cz per l'8 e 9/12 restano solo tram 9 sospeso fino al 18/12, Flora (A) chiusa e Airport Express con fermate modificate a Hlavní nádraží; nessun avviso per le altre linee dell'itinerario e nessuno sciopero trovato. Zoo 8–11/12: 9–16, Nord chiuso, trenino fuori servizio. Signal Space: mer 9 10:00–18:00 (ultimo ingresso 17:00). Da confermare: hrad.cz (403), funicolare DPP, posti della cena folk, ghiaccio prima della partenza del 9 (nessuna allerta ČHMÚ trovata).",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -69,10 +69,10 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-08T11:10:00Z",
+    "generale": "2026-12-08T17:10:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
-    "d6-zoo": "2026-12-08T11:10:00Z",
+    "d6-zoo": "2026-12-08T17:10:00Z",
     "d6-mincovna": "2026-11-21T06:09:25Z",
     "d8-mincovna": "2026-12-08T06:08:00Z",
     "d7-vytopna": "2026-12-07T06:10:00Z",
@@ -84,11 +84,11 @@
     "d8-lokal": "2026-12-08T06:08:00Z",
     "d7-funicolare": "2026-12-07T17:15:00Z",
     "d7-vikarka": "2026-12-07T11:20:00Z",
-    "d8-signal": "2026-12-08T06:08:00Z",
+    "d8-signal": "2026-12-08T17:10:00Z",
     "d6-folk": "2026-12-07T17:15:00Z",
     "d8-uprince": "2026-12-08T06:08:00Z",
     "d8-blatnice": "2026-12-08T06:08:00Z",
-    "d9-aeroporto": "2026-12-08T11:10:00Z"
+    "d9-aeroporto": "2026-12-08T17:10:00Z"
   },
   "domaniDaControllare": {
     "2026-12-05": [
@@ -194,7 +194,7 @@
       ],
       "nota": "Mar 8 e mer 9: Nord chiuso, Sud e Sklenářka 14:00, principale 15:30; trenino fuori servizio (sito ufficiale).",
       "fonte": "https://www.zoopraha.cz/en/before-visit/opening-time",
-      "controllato": "2026-12-08T11:10:00Z"
+      "controllato": "2026-12-08T17:10:00Z"
     },
     "d6-zoo-seggiovia": {
       "giorno": "2026-12-06",
@@ -300,9 +300,9 @@
           "testo": "Aperto 10:00–19:00 (ult. 18:00)"
         }
       ],
-      "nota": "Mar 8 10:00–19:00, mer 9 10:00–18:00, gio 10 chiuso (sito ufficiale).",
+      "nota": "Mar 8 10:00–19:00, mer 9 10:00–18:00 (ult. 17:00), gio 10 chiuso (sito ufficiale).",
       "fonte": "https://www.signalspace.com/visit-us",
-      "controllato": "2026-12-08T06:08:00Z"
+      "controllato": "2026-12-08T17:10:00Z"
     },
     "d8-uprince": {
       "giorno": "2026-12-08",
