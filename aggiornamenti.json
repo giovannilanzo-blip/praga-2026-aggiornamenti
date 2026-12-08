@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-07T17:15:00Z",
-  "ultimoControllo": "2026-12-07T17:15:00Z",
-  "controlli": 56,
+  "generato": "2026-12-08T06:08:00Z",
+  "ultimoControllo": "2026-12-08T06:08:00Z",
+  "controlli": 57,
   "esito": "parziale",
-  "messaggio": "Controllo del 7 dicembre (18:00): 1 novità. Signal Space martedì 8 dicembre aperto 10:00–19:00 (ultimo ingresso 18:00), non fino alle 20:00. Confermati su pid.cz: tram 9 sospeso fino al 18/12, tram 15 fermo nella notte 7–8/12 (22:00–4:00), Flora (A) chiusa, Airport Express con fermate spostate in via Opletalova a Hlavní nádraží; nessun avviso per tram 6, 17, 22, 23, 26, 42, bus 112 e 234, metro B, filobus 59, funicolare. Nessuno sciopero trovato. Zoo 8–9/12: 9–16, Nord chiuso, principale 15:30, Sud 14:00. Mercatini Città Vecchia e San Venceslao 10–22. Cambio CNB 24,39. Da confermare: hrad.cz (403), posti di To Mars! e della cena folk, previsione meteo puntuale.",
+  "messaggio": "Controllo dell'8 dicembre (7:00): nessuna novità. Su pid.cz per l'8 e 9/12 restano solo tram 9 sospeso fino al 18/12, Flora (A) chiusa e Airport Express con fermate modificate a Hlavní nádraží; nessun avviso per tram 6, 15, 17, 22, 23, 26, 42, bus 112 e 234, metro B e C, filobus 59, funicolare. Nessuno sciopero trovato. Zoo 8–9/12: 9–16, Nord chiuso, principale 15:30, Sud 14:00. Signal Space mar 8 10–19 (ultimo ingresso 18), mer 9 10–18. Lokál, Mincovna, U Prince, Blatnička secondo orario abituale. Castello 9–17 (prague.eu). Cambio CNB 24,39 (fixing del 7/12). Da confermare: hrad.cz (403), posti della cena folk, To Mars!, meteo puntuale (possibile ghiaccio dopo il gelo).",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -69,24 +69,26 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-07T17:15:00Z",
+    "generale": "2026-12-08T06:08:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
-    "d6-zoo": "2026-12-07T17:15:00Z",
+    "d6-zoo": "2026-12-08T06:08:00Z",
     "d6-mincovna": "2026-11-21T06:09:25Z",
-    "d8-mincovna": "2026-12-07T06:10:00Z",
+    "d8-mincovna": "2026-12-08T06:08:00Z",
     "d7-vytopna": "2026-12-07T06:10:00Z",
     "d7-venceslao": "2026-12-07T17:15:00Z",
     "d6-mercatino": "2026-12-07T17:15:00Z",
     "d7-castello": "2026-12-07T11:20:00Z",
     "d7-salita": "2026-11-24T06:07:28Z",
     "d6-planetario": "2026-12-06T17:10:00Z",
-    "d8-lokal": "2026-12-07T17:15:00Z",
+    "d8-lokal": "2026-12-08T06:08:00Z",
     "d7-funicolare": "2026-12-07T17:15:00Z",
     "d7-vikarka": "2026-12-07T11:20:00Z",
-    "d8-signal": "2026-12-07T17:15:00Z",
+    "d8-signal": "2026-12-08T06:08:00Z",
     "d6-folk": "2026-12-07T17:15:00Z",
-    "d8-uprince": "2026-12-07T17:15:00Z"
+    "d8-uprince": "2026-12-08T06:08:00Z",
+    "d8-blatnice": "2026-12-08T06:08:00Z",
+    "d9-aeroporto": "2026-12-08T06:08:00Z"
   },
   "domaniDaControllare": {
     "2026-12-05": [
@@ -169,6 +171,10 @@
       {
         "id": "generale",
         "testo": "Per l'aeroporto verificare su pid.cz e idos.cz il percorso dell'Airport Express (fermate modificate a Hlavní nádraží) e gli orari del mattino."
+      },
+      {
+        "id": "d9-aeroporto",
+        "testo": "Possibile ghiaccio dopo il gelo di inizio dicembre: controllare la previsione ČHMÚ prima di partire."
       }
     ]
   },
@@ -188,7 +194,7 @@
       ],
       "nota": "Mar 8 e mer 9: Nord chiuso, Sud e Sklenářka 14:00, principale 15:30; trenino fuori servizio (sito ufficiale).",
       "fonte": "https://www.zoopraha.cz/en/before-visit/opening-time",
-      "controllato": "2026-12-07T17:15:00Z"
+      "controllato": "2026-12-08T06:08:00Z"
     },
     "d6-zoo-seggiovia": {
       "giorno": "2026-12-06",
@@ -222,9 +228,9 @@
           "testo": "Aperto 11:30–23:00"
         }
       ],
-      "nota": "Martedì 8 aperto 11:30–23:00, cucina fino alle 22:00; nessuna chiusura a dicembre.",
+      "nota": "Lun–ven 11:30–23:00, cucina fino alle 22:00; orari speciali solo 24–26 e 31/12.",
       "fonte": "https://www.restauracemincovna.cz/",
-      "controllato": "2026-12-07T06:10:00Z"
+      "controllato": "2026-12-08T06:08:00Z"
     },
     "d8-lokal": {
       "giorno": "2026-12-08",
@@ -235,8 +241,8 @@
         }
       ],
       "nota": "Sito ufficiale: lun–sab 11:00–24:00; nessun avviso di dicembre.",
-      "controllato": "2026-12-07T17:15:00Z",
-      "fonte": "https://lokal-dlouha.ambi.cz/"
+      "fonte": "https://lokal-dlouha.ambi.cz/",
+      "controllato": "2026-12-08T06:08:00Z"
     },
     "d7-castello": {
       "giorno": "2026-12-07",
@@ -294,9 +300,9 @@
           "testo": "Aperto 10:00–19:00 (ult. 18:00)"
         }
       ],
-      "nota": "Orario ridotto 7–11 dicembre: mar 8 10:00–19:00, mer 9 10:00–18:00 (sito ufficiale).",
+      "nota": "Mar 8 10:00–19:00, mer 9 10:00–18:00, gio 10 chiuso (sito ufficiale).",
       "fonte": "https://www.signalspace.com/visit-us",
-      "controllato": "2026-12-07T17:15:00Z"
+      "controllato": "2026-12-08T06:08:00Z"
     },
     "d8-uprince": {
       "giorno": "2026-12-08",
@@ -306,9 +312,9 @@
           "testo": "Aperto 9:00–23:30"
         }
       ],
-      "nota": "Terrazza aperta tutti i giorni; nessuna chiusura l'8 dicembre indicata.",
+      "nota": "Terrazza aperta tutti i giorni; prenotazione consigliata; servizio può cambiare con il maltempo.",
       "fonte": "https://www.terasauprince.com/",
-      "controllato": "2026-12-07T17:15:00Z"
+      "controllato": "2026-12-08T06:08:00Z"
     },
     "d6-folk": {
       "giorno": "2026-12-08",
@@ -318,9 +324,21 @@
           "testo": "Posti per l'8/12 da confermare"
         }
       ],
-      "nota": "Spettacolo alle 19:00 a Restaurant Michal, adatto ai bambini; posti e prezzo per l'8/12 non leggibili, prenotazione consigliata.",
+      "nota": "Spettacolo alle 19:00 a Restaurant Michal, adatto ai bambini; posti per l'8/12 non leggibili sul sito, prenotazione consigliata.",
       "fonte": "https://www.avantgarde-prague.com/traditional-dinner-with-folk-dancing/",
-      "controllato": "2026-12-07T17:15:00Z"
+      "controllato": "2026-12-08T06:08:00Z"
+    },
+    "d8-blatnice": {
+      "giorno": "2026-12-08",
+      "etichette": [
+        {
+          "stato": "aperto",
+          "testo": "Aperto 11:00–23:00"
+        }
+      ],
+      "nota": "Lun–sab 11:00–23:00 secondo prague.eu; sito del locale non letto, confermare per telefono.",
+      "fonte": "https://prague.eu/en/object/food/1299/blatnicka-slovacka-vicha",
+      "controllato": "2026-12-08T06:08:00Z"
     }
   }
 }
