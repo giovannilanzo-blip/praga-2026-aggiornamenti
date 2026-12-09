@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-09T11:10:00Z",
-  "ultimoControllo": "2026-12-09T11:10:00Z",
-  "controlli": 61,
+  "generato": "2026-12-09T17:10:00Z",
+  "ultimoControllo": "2026-12-09T17:10:00Z",
+  "controlli": 62,
   "esito": "parziale",
-  "messaggio": "Controllo del 9 dicembre (12:00): nessuna novità. Per la partenza su pid.cz nessun avviso per tram 26 e filobus 59 (il disservizio al Terminál 1 è finito l'8 dicembre alle 12:35), nessuno sciopero. Restano Flora (A) chiusa e Airport Express con fermate modificate a Hlavní nádraží. Ghiaccio e neve possibili: lasciare margine per l'aeroporto.",
+  "messaggio": "Controllo del 9 dicembre (18:00): nuovo avviso DPP su ritardi dei tram 9, 15, 17, 22, 23, 26 dalle 14:15 fino a nuovo avviso. Nessuno sciopero, nessun avviso per metro B e C, bus 112 e 234, filobus 59, funicolare del Petřín. Zoo aperto 9:00–16:00 il 10 e l'11 dicembre. Flora (A) resta chiusa.",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -80,10 +80,24 @@
       "testo": "Secondo ČTK su previsione ČHMÚ strade e marciapiedi possono ghiacciare fino a mercoledì mattina e da mercoledì è prevista neve in arrivo da ovest (fino a 15 cm nelle zone occidentali e nord-orientali, pioggia possibile in pianura). Partire dall'alloggio alle 8:30, non alle 8:45, usare scarpe antiscivolo e controllare IDOS su tram 26 e filobus 59 prima di uscire; in caso di ritardi valutare il taxi.",
       "fonte": "https://www.ceskenoviny.cz/zpravy/2911887",
       "superata": false
+    },
+    {
+      "id": "agg-20261209-2",
+      "pubblicata": "2026-12-09T17:10:00Z",
+      "gravita": "bassa",
+      "giorno": "2026-12-10",
+      "riguarda": {
+        "tipo": "generale",
+        "id": "generale"
+      },
+      "titolo": "Tram 9, 15, 17, 22, 23, 26: ritardi dal 9 dicembre",
+      "testo": "DPP segnala ritardi consistenti su questi tram dal 9 dicembre alle 14:15 fino a nuovo avviso. Per chi si trattiene in città il 10 e l'11 dicembre, lasciare margine negli spostamenti e controllare idos.cz. Zoo Praha aperto 9:00–16:00 anche il 10 e l'11 dicembre (ingresso principale fino alle 15:30, Nord chiuso, trenino fuori servizio).",
+      "fonte": "https://pid.cz/en/changes/",
+      "superata": false
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-09T11:10:00Z",
+    "generale": "2026-12-09T17:10:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
     "d6-zoo": "2026-12-08T17:10:00Z",
