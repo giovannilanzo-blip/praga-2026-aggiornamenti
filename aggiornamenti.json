@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-09T06:07:00Z",
-  "ultimoControllo": "2026-12-09T06:07:00Z",
-  "controlli": 60,
+  "generato": "2026-12-09T11:10:00Z",
+  "ultimoControllo": "2026-12-09T11:10:00Z",
+  "controlli": 61,
   "esito": "parziale",
-  "messaggio": "Controllo del 9 dicembre (7:00): per la partenza su pid.cz restano solo tram 9 sospeso fino al 18/12, Flora (A) chiusa e Airport Express con fermate modificate a Hlavní nádraží; nessun avviso per tram 26 e filobus 59, nessuno sciopero trovato. Meteo: possibile ghiaccio fino a mercoledì mattina e neve da mercoledì in arrivo da ovest (ČTK/ČHMÚ): lasciare margine per l'aeroporto. Zoo 9–11/12: 9–16, Nord chiuso. Da confermare: hrad.cz (403) e funicolare DPP.",
+  "messaggio": "Controllo del 9 dicembre (12:00): nessuna novità. Per la partenza su pid.cz nessun avviso per tram 26 e filobus 59 (il disservizio al Terminál 1 è finito l'8 dicembre alle 12:35), nessuno sciopero. Restano Flora (A) chiusa e Airport Express con fermate modificate a Hlavní nádraží. Ghiaccio e neve possibili: lasciare margine per l'aeroporto.",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -83,7 +83,7 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-09T06:07:00Z",
+    "generale": "2026-12-09T11:10:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
     "d6-zoo": "2026-12-08T17:10:00Z",
