@@ -5,11 +5,11 @@
     "a": "2026-12-09",
     "citta": "Praga"
   },
-  "generato": "2026-12-11T06:07:00Z",
-  "ultimoControllo": "2026-12-11T06:07:00Z",
-  "controlli": 66,
+  "generato": "2026-12-11T11:07:00Z",
+  "ultimoControllo": "2026-12-11T11:07:00Z",
+  "controlli": 67,
   "esito": "parziale",
-  "messaggio": "Controllo dell'11 dicembre (07:20): nessuno sciopero. PID: tram 9 sospeso Nákladové nádraží Žižkov – Ohrada fino al 18/12, Flora (A) chiusa; nessuna limitazione attiva per le altre linee dell'itinerario, Airport Express e funicolare senza avvisi. Zoo 9:00–16:00 (venerdì Nord chiuso, otarie chiuse). Mercatini 11–13/12 confermati. Neve e ghiaccio previsti l'11 e il 12. planetum.cz senza programma leggibile.",
+  "messaggio": "Controllo dell'11 dicembre (12:07): nessuna novità. PID: tram 9 sospeso Nákladové nádraží Žižkov – Ohrada fino al 18/12, Flora (A) chiusa; nessun avviso per funicolare, Airport Express o scioperi. Zoo 9:00–16:00 (feriali Nord chiuso, sab/dom ingressi fino alle 15:30). Signal Space chiuso il 10, serata l'11 dicembre. Cambio CNB 24,47 (10/12). planetum.cz senza programma leggibile.",
   "novita": [
     {
       "id": "agg-20261119-prova",
@@ -139,10 +139,10 @@
     }
   ],
   "verificatoIl": {
-    "generale": "2026-12-11T06:07:00Z",
+    "generale": "2026-12-11T11:07:00Z",
     "t-vytopna": "2026-11-19T17:07:54Z",
     "t-zoo": "2026-11-21T06:09:25Z",
-    "d6-zoo": "2026-12-11T06:07:00Z",
+    "d6-zoo": "2026-12-11T11:07:00Z",
     "d6-mincovna": "2026-11-21T06:09:25Z",
     "d8-mincovna": "2026-12-08T06:08:00Z",
     "d7-vytopna": "2026-12-07T06:10:00Z",
@@ -150,11 +150,11 @@
     "d6-mercatino": "2026-12-07T17:15:00Z",
     "d7-castello": "2026-12-07T11:20:00Z",
     "d7-salita": "2026-11-24T06:07:28Z",
-    "d6-planetario": "2026-12-11T06:07:00Z",
+    "d6-planetario": "2026-12-11T11:07:00Z",
     "d8-lokal": "2026-12-08T06:08:00Z",
     "d7-funicolare": "2026-12-07T17:15:00Z",
     "d7-vikarka": "2026-12-07T11:20:00Z",
-    "d8-signal": "2026-12-11T06:07:00Z",
+    "d8-signal": "2026-12-11T11:07:00Z",
     "d6-folk": "2026-12-07T17:15:00Z",
     "d8-uprince": "2026-12-08T06:08:00Z",
     "d8-blatnice": "2026-12-08T06:08:00Z",
@@ -274,7 +274,7 @@
       ],
       "nota": "11/12: Nord chiuso, principale 15:30, Sud 14:00; otarie chiuse; sab 12 tutti gli ingressi 15:30; trenino fuori servizio (sito ufficiale).",
       "fonte": "https://www.zoopraha.cz/en/before-visit/opening-time",
-      "controllato": "2026-12-11T06:07:00Z"
+      "controllato": "2026-12-11T11:07:00Z"
     },
     "d6-zoo-seggiovia": {
       "giorno": "2026-12-06",
@@ -298,7 +298,7 @@
       ],
       "nota": "planetum.cz non mostra programma né posti per il 10 e 11/12: confermare sul sito o in biglietteria.",
       "fonte": "https://www.planetum.cz/en/",
-      "controllato": "2026-12-11T06:07:00Z"
+      "controllato": "2026-12-11T11:07:00Z"
     },
     "d8-mincovna": {
       "giorno": "2026-12-08",
